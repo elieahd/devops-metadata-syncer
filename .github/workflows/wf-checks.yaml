@@ -42,7 +42,7 @@ jobs:
           slug: ${{ github.repository }}
 
       - name: 🔍 Sonar code analysis
-        uses: sonarsource/sonarqube-scan-action@v8
+        uses: sonarsource/sonarqube-scan-action@v9
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
